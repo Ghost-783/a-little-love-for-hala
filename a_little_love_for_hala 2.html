@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffe6ef">
+<title>A Little Love for Hala</title>
+<style>
+:root{--pink:#f7b8cc;--deep:#b94f78;--ink:#754456;--cream:#fff9fb}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Tahoma,Arial,sans-serif;color:var(--ink);background:radial-gradient(circle at 15% 15%,#fff 0 3px,transparent 4px),linear-gradient(145deg,#fff8fb,#ffe5ee 55%,#fbd0df);overflow-x:hidden}
+main{min-height:100vh;display:grid;place-items:center;padding:28px 16px;position:relative}
+.card{width:min(100%,520px);text-align:center;background:#ffffffd9;border:1px solid #fff;box-shadow:0 18px 55px #c66b8a24;border-radius:30px;padding:34px 24px;position:relative;z-index:2}
+.kicker{font-size:13px;letter-spacing:2px;color:#bd7590;margin-bottom:12px;direction:ltr}
+h1{font-family:Georgia,serif;font-size:clamp(28px,7vw,42px);color:var(--deep);margin:0 0 12px;direction:ltr}
+.subtitle{font-size:16px;line-height:1.9;margin:0 auto 24px;max-width:360px}
+.envelope-button{border:0;background:transparent;cursor:pointer;padding:10px;display:block;margin:0 auto 12px}
+.envelope{width:190px;height:132px;position:relative;background:#f4a9c2;border-radius:8px;box-shadow:0 12px 22px #b94f7830;overflow:hidden;transition:transform .25s}
+.envelope:before{content:"";position:absolute;inset:0;background:#f8c1d2;clip-path:polygon(0 0,50% 55%,100% 0);z-index:2;transform-origin:top;transition:transform .6s}
+.envelope:after{content:"";position:absolute;inset:0;background:linear-gradient(35deg,transparent 49%,#df86a5 50%,transparent 51%),linear-gradient(-35deg,transparent 49%,#e38da9 50%,transparent 51%);opacity:.7}
+.seal{position:absolute;z-index:3;left:50%;top:52%;transform:translate(-50%,-50%);font-size:28px}
+.envelope-button:hover .envelope{transform:translateY(-5px)}
+.hint{font-size:13px;color:#b4778e;margin:6px 0 0}
+.letter{display:none;text-align:right;background:#fffafd;border:1px solid #f8d9e4;border-radius:22px;padding:23px 21px;margin-top:24px;line-height:2.15;animation:appear .7s ease}
+.letter.show{display:block}
+.letter h2{text-align:center;color:var(--deep);font-size:23px;margin:0 0 12px}
+.letter p{margin:0 0 13px;font-size:15px}
+.signature{text-align:center;color:var(--deep);font-weight:bold;margin-top:18px!important}
+.footer{font-size:12px;color:#bd8b9e;margin-top:22px}
+.heart{position:fixed;bottom:-30px;color:#e98eae;opacity:.55;animation:float 9s linear infinite;pointer-events:none}
+.heart:nth-child(2){left:12%;animation-delay:2s;font-size:20px}.heart:nth-child(3){left:82%;animation-delay:4s;font-size:25px}.heart:nth-child(4){left:62%;animation-delay:1s;font-size:16px}
+@keyframes float{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:420px){.card{padding:28px 18px}.letter{padding:19px 16px}.letter p{font-size:14px}}
+</style>
+</head>
+<body>
+<span class="heart" style="left:28%">♥</span><span class="heart">♥</span><span class="heart">♥</span><span class="heart">♥</span>
+<main>
+<section class="card">
+  <div class="kicker">A LITTLE LOVE FOR HALA</div>
+  <h1>A Little Love for Hala</h1>
+  <p class="subtitle">فيه شيء صغير، لكنه جاي من قلب يحبك كثير… 💗</p>
+  <button class="envelope-button" id="openLetter" aria-label="افتحي الرسالة">
+    <div class="envelope"><span class="seal">♥</span></div>
+  </button>
+  <p class="hint" id="hint">افتحيني يا حلا 🎀</p>
+  <article class="letter" id="letter">
+    <h2>إلى أميرتي حلا 🎀</h2>
+    <p>حلا، يا أجمل صدفة وأحلى أقداري…</p>
+    <p>يمكن ما أعرف أوصف لك قد إيش أحبك، ولا أقدر أجمع كل اللي بقلبي لك في كلمات، لكن أبيك تعرفين إنك شخص مختلف عن الكل، وجودك لحاله يخلّي أيامي أحلى.</p>
+    <p>أحب تفاصيلك الصغيرة قبل الكبيرة، أحب ضحكتك، كلامك، وحتى أبسط الأشياء اللي تسوينها بدون ما تنتبهين لها.</p>
+    <p>لو خيّروني بين ألف شخص وبينك، باختارك أنتِ كل مرة، مو لأنك الأفضل بعيني وبس، لكن لأن قلبي اختارك وما عاد يشوف غيرك.</p>
+    <p>أبي أكون الشخص اللي يطمن قلبك، ويضحكك إذا زعلتي، ويكون معك في أيامك الحلوة والصعبة.</p>
+    <p><strong>حلا، أنتِ مو مجرد شخص أحبه، أنتِ الشخص اللي أتمنى أكمل معه كل الحكاية.</strong></p>
+    <p>أحبك اليوم، وبكرة، وكل يوم أكثر من اللي قبله. ❤️</p>
+    <p class="signature">من شخص قلبه اختارك أنتِ. 💌</p>
+  </article>
+  <div class="footer">صُنعت بكل حب، عشانك يا حلا 💗</div>
+</section>
+</main>
+<script>
+document.getElementById('openLetter').addEventListener('click',function(){
+  document.getElementById('letter').classList.add('show');
+  document.getElementById('hint').textContent='هذي لك، بكل الحب ❤️';
+  this.querySelector('.envelope').style.transform='scale(.96)';
+  this.disabled=true;
+});
+</script>
+</body>
+</html>
